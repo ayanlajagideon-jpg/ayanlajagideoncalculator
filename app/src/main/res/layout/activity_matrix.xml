@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="2x2 Matrix Determinant"
+        android:textSize="24sp"
+        android:layout_marginBottom="16dp"/>
+
+    <GridLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:rowCount="2"
+        android:layout_gravity="center">
+
+        <EditText android:id="@+id/m00" android:layout_width="60dp" android:layout_height="wrap_content" android:hint="0,0" android:inputType="numberDecimal|numberSigned"/>
+        <EditText android:id="@+id/m01" android:layout_width="60dp" android:layout_height="wrap_content" android:hint="0,1" android:inputType="numberDecimal|numberSigned"/>
+        <EditText android:id="@+id/m10" android:layout_width="60dp" android:layout_height="wrap_content" android:hint="1,0" android:inputType="numberDecimal|numberSigned"/>
+        <EditText android:id="@+id/m11" android:layout_width="60dp" android:layout_height="wrap_content" android:hint="1,1" android:inputType="numberDecimal|numberSigned"/>
+    </GridLayout>
+
+    <Button
+        android:id="@+id/btnCalcDet"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Calculate Determinant"
+        android:layout_marginTop="16dp"
+        android:layout_gravity="center"/>
+
+    <TextView
+        android:id="@+id/tvMatrixResult"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Result: "
+        android:textSize="20sp"
+        android:layout_marginTop="16dp"
+        android:layout_gravity="center"/>
+
+</LinearLayout>
